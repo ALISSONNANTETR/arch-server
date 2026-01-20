@@ -1,6 +1,6 @@
 # Personal Server Project – Arch Linux
 
-📌 [English Version](README_en.md)
+📌 [English Version](/README.md)
 
 Este projeto documenta a configuração de um **servidor pessoal** rodando Arch Linux, incluindo serviços de **NGINX**, **PostgreSQL**, **WireGuard VPN**, **Nextcloud** e medidas de **hardening**. O objetivo é criar um ambiente seguro, acessível remotamente e pronto para aprendizado e portfólio.
 
